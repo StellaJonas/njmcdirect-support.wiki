@@ -1,0 +1,15 @@
+Civil recovery proceedings are a traffic https://www.kiva.org/team/ticketpayment debt collection tool used by some municipalities in New Jersey. The process of Civil Recovery proceedings are not criminal charges, but rather a civil court action that can be brought against you by the municipality.
+
+Civil recovery Proceedings are designed to collect money from people who have been issued violations of traffic tickets but failed to pay fines them. For example, if you were involved in an accident that resulted in property damage or injuries to other people, the municipality court could seek to recover much larger amounts than they would otherwise collect through traditional methods like NJ surcharges and driving license suspensions. Please urge to pay tickets at [www.njmcdirect.com](https://njmcdirect.support/), before you move to “civil recovery proceedings” for traffic violation under receiving order done on roads of New Jersey State.
+
+Civil recovery proceedings can be very complicated because they involve many different rules and procedures that apply solely to this type of litigation. You should speak with a lawyer before you decide whether to hire one or not. The civil recovery freezing order process is a powerful tool that gives the government a way to collect on traffic tickets payments. The government can use this process to collect on fines, traffic citation surcharges and other fees that were ordered by a court.
+
+Civil Recovery Proceedings are used by traffic enforcement officers and municipal courts to collect money from people who have been found plead guilty of traffic offenses. Civil recovery -proceedings can be brought against anyone who has had their driver’s license suspended as a result of failure to pay fines for Traffic Tickets or moving violations.
+
+If you are charged with a Traffic https://www.kiva.org/team/speeding_ticket Violation or Moving Violation, you may have the option of Plead Guilty and paying NJ Surcharges and avoiding a criminal record. However, if you do not pay the surcharged debt and do not appear in NJ court, the court will issue a warrant for your arrest. If you do not show up for Municipal court or pay the fine, the court may issue an arrest warrant or suspend your driver’s license and the municipal court will start a process of Civil Recovery Proceedings for freezing order.
+
+The civil recovery proceedings process begins when the court receives your payment of all fines associated with your traffic citation(s). The Court will then forward your case to the Department of Public Safety (DPS) for processing. There are many reasons why a person may decide to contest a speeding ticket, but many civil recovery in summary proceedings are decided differently than criminal cases. A lawyer will be able to explain how you should proceed with your case of civil recovery proceedings for violating https://www.kiva.org/team/traffic_violation.
+
+Location: unted states
+
+[Team website](https://njmcdirect.support/)
