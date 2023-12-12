@@ -1,6 +1,6 @@
 Speeding tickets are usually issued for moving violations that occur while driving. They can be issued by police officers, school crossing guards and other authorized parties who have been trained in the rules of the road.
 
-Speeding tickets points can be issued for a number of different Moving Violations, including speeding, running a red light and failing to stop at a stop sign. Some "Speeding Ticket" Points are issued as warnings, but most require payment or a municipal court appearance. If you get a speeding ticket , try making the https://www.kiva.org/team/ticketpayment payment on [NJMCDirect platform](https://njmcdirect.support/).
+Speeding tickets points can be issued for a number of different Moving Violations, including speeding, running a red light and failing to stop at a stop sign. Some "Speeding Ticket" Points are issued as warnings, but most require payment or a municipal court appearance. If you get a speeding ticket , try making the https://github.com/StellaJonas/njmcdirect-support/wiki/ticketpayment payment on [NJMCDirect platform](https://njmcdirect.support/).
 
 Speeding ticket limit signs indicate the maximum speed that drivers should travel when traveling on certain roads or highways. The points of speeding ticket is considered an infraction when drivers exceed the posted speed limit by more than 10 miles per hour.
 
