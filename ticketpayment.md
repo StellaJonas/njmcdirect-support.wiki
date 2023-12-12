@@ -1,0 +1,13 @@
+A traffic ticket payment is not criminal, but it can have serious consequences for your driving record and insurance rates. If you are convicted of any moving violation, points will be added to your driving record. These points can increase the cost of your insurance premiums and can even cause your driving license to be suspended or revoked then you have renew your driver's license. The good news is there are ways to fight Traffic Tickets Payments in court so that you do not have to pay traffic ticket fines or suffer additional consequences such as increased insurance rates for moving https://www.kiva.org/team/traffic_violation
+
+and renew your driving license.
+
+When you get a parking "ticket payment", you have three options: pay the parking ticket- payment fine, contest the ticket citation or go to municipal court. If you choose to pay https://www.kiva.org/team/speeding_ticket parking payment with ticket number, it's important to know the different methods of paying your Ticket payment fine online, which depend on the type of speeding parking ticket you got. If you want to pay a traffic payment speeding ticket
+
+online , you can do so in person or online. You can also mail in your payment of traffic ticket or use a credit card over the phone. Here are some of the different ways you can pay for your traffic ticket surcharges. You can pay NJ ticket payment in person at any New Jersey municipal court or police station on weekdays from 9 a.m. until 4 p.m., except for holidays (see below).You can call customer support for more information. Bring your ticket payment receipt and ticket number with you as proof that you've paid your surcharge debt. There are no cash ticket payments in ticket registry at these locations. So We highly recommend you pay tickets directly to NJ municipal courts via [www.njmcdirect.com](https://njmcdirect.support/)
+
+Mail your check or money order payable to "New Jersey State Treasurer" along with your completed plea form (which will be provided by mail once you've been notified of your court date) and proof of insurance. If you pay your ticket payment fine before the due date, you can avoid municipal court fees and save on insurance rates. If you don't pay tickets on time, you'll have to go to court and may face additional fines. For more updates regarding ticket payment information call Customer Support team at any time with [https://www.kiva.org/team/civil_recovery_proceedin…](https://www.kiva.org/team/civil_recovery_proceedings)
+
+Location: United States of America
+
+[Team website](https://njmcdirect.support/)
